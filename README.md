@@ -1,97 +1,234 @@
-# 👋 Hello, I'm Saharyar Javed  
-### 💻 Passionate Software Developer | Student at MANUU | Building Scalable & User-Friendly Apps  
 
-[![Email](https://img.shields.io/badge/Email-rakibjaved1826@gmail.com-8A2BE2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rakibjaved1826@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-9370DB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://saharyarjaved.page.gd/Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8B008B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saharyar-javed-8300162a4/)
-[![Phone](https://img.shields.io/badge/Phone-7564002401-9932CC?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+917564002401)
+<!-- ================= PROFILE HEADER ================= -->
 
-📍 **Hyderabad, Telangana, India**  
-🎓 **Pursuing Bachelor's at Maulana Azad National Urdu University (MANUU)**  
-📘 **Diploma in CSE from RKDF University (70%)**  
+<div align="center">
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12002F,50:6C2BD9,100:A855F7&height=220&section=header&text=Saharyar%20Javed&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=60&descSize=18" width="100%" />
 
-## 💜 Tech Stack  
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Building+Intelligent+Applications;Exploring+Artificial+Intelligence;Researching+Graph+Neural+Networks;Turning+Ideas+Into+Reality" alt="Typing SVG" />
+</a>
 
-### **Frontend Development**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+<br/><br/>
 
-### **Backend Development**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+<a href="https://saharyarjaved-cs1f7i2fm-saharyar-javeds-projects.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/saharyar-javed-8300162a4/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:rakibjaved1826@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/saharyarjaved">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+</a>
 
-### **Languages & Tools**  
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=saharyarjaved&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge" />
+
+</div>
 
 ---
 
-## 🌟 About Me  
-I'm a highly motivated software developer passionate about creating **efficient, scalable, and user-friendly applications**. I enjoy turning ideas into reality through code and am always eager to learn new technologies and frameworks. My goal is to contribute to meaningful projects that make a real impact ✨.
+## 💫 About Me
+
+Hello! I'm **Saharyar Javed**, a Computer Science student and passionate developer interested in building modern software solutions and exploring Artificial Intelligence.
+
+I enjoy combining software engineering with intelligent technologies to solve real-world problems.
+
+- 💻 Passionate about Software Development.
+- 🤖 Exploring Artificial Intelligence & Machine Learning.
+- 🧬 Developing research-oriented AI/ML projects.
+- 🧠 Interested in Graph Neural Networks and Deep Learning.
+- 🌐 Building modern and user-friendly web applications.
+- 🚀 Always learning, experimenting and creating.
+
+📍 **Location:** Hyderabad, Telangana, India  
+🎓 **University:** RKDF University, Bhopal
 
 ---
 
-## 🎨 Featured Project  
+## ⚡ Technologies & Tools
 
-### **🖼️ KitKat – AI Image Editing Platform**  
-🔗 **Live Demo:** [kitkat123.netlify.app](https://kitkat123.netlify.app/)  
-📂 **GitHub Repo:** [github.com/saharyarjaved/kitkat](https://github.com/saharyarjaved/kitkat)  
+### 💻 Programming Languages
 
-A modern **AI-powered image editing web application** built with **JavaScript & Next.js**. Features include:  
-- 🎨 **Enhance photos & generate creative artwork**  
-- 🤖 **Apply smart AI-based edits**  
-- ⚡ **Sleek, intuitive, and user-friendly interface**  
-- 🚀 **Optimized for performance and scalability**  
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,javascript,php" />
+</p>
 
----
+### 🎨 Frontend Development
 
-## 📜 Certifications  
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,flutter" />
+</p>
 
-| Certification | Issuer | Date | Credential ID |
-|--------------|--------|------|---------------|
-| **Flutter – Cross-platform App Development** | Simplilearn | Nov 2025 | `9482550` |
-| **Certified PHP Engineer** | Simplilearn | Jan 2025 | `9537870` |
-| **Modern Database Systems** | Saylor Academy | Nov 2025 | `0875074063SJ` |
-| **JavaScript Core Concepts** | Saylor Academy | Nov 2025 | `5103725889SJ` |
-| **Python Programming** | Saylor Academy | Nov 2025 | `1263139236SJ` |
+### ⚙️ Backend & Database
 
----
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,mongodb,mysql,postgres,firebase,supabase" />
+</p>
 
-## 📚 Education  
+### 🧠 AI, Machine Learning & Data Science
 
-- **🎓 Bachelor's in Computer Science**  
-  *Maulana Azad National Urdu University (MANUU)* | 2025–2028 | Hyderabad  
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,numpy,pandas" />
+</p>
 
-- **📘 Diploma in Computer Science & Engineering**  
-  *RKDF University* | 2022–2024 | Bhopal | **70%**  
+### 🛠️ Development Tools
 
-- **📖 Intermediate (PCM)**  
-  *Jehanabad College* | 2019–2021 | **48%**  
-
-- **📝 Matriculation**  
-  *Bihar School Examination Board (BSEB)* | 2018–2019 | **62%**  
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+</p>
 
 ---
 
-## 📬 Let's Connect!  
-I'm always open to collaborating on interesting projects, discussing tech, or just having a chat!  
+## 🚀 Featured Projects
 
-💜 **Email:** [rakibjaved1826@gmail.com](mailto:rakibjaved1826@gmail.com)  
-📱 **Phone:** +91 7564002401  
-🔗 **LinkedIn:** [linkedin.com/in/saharyar-javed-8300162a4](https://www.linkedin.com/in/saharyar-javed-8300162a4/)  
-🐙 **GitHub:** [github.com/saharyarjaved](https://github.com/saharyarjaved)  
+### 🧬 01. DrugMicrobeAI
+#### AI-Powered Drug–Microbe Interaction Prediction
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Artificial_Intelligence-8B5CF6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Deep_Learning-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Research_Project-059669?style=for-the-badge" />
+
+</div>
+
+An AI/ML research project focused on predicting potential interactions between drugs and microorganisms using **Heterogeneous Graph Attention Networks (HaGAT)**.
+
+The research explores graph-based learning techniques to represent complex relationships between drugs and microbes and improve interaction prediction.
+
+**🔬 Research Highlights**
+
+- 🧪 Drug–Microbe Interaction Prediction.
+- 🧠 Heterogeneous Graph Representation Learning.
+- 🔗 Heterogeneous Graph Attention Network (HaGAT).
+- 📊 Comparative analysis of GCN and GAT architectures.
+- ⚡ Model evaluation using ROC-AUC and other performance metrics.
+
+**🛠️ Technology Stack**
+
+`Python` `PyTorch` `PyTorch Geometric` `NetworkX` `Scikit-learn` `RDKit` `NumPy` `Pandas`
+
+<div align="center">
+
+<a href="https://github.com/saharyarjaved/DrugMicrobeAI">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
-> 💫 *"First, solve the problem. Then, write the code." – John Johnson*
+### 🎨 02. KitKat – AI Image Editing Platform
+
+A modern AI-powered image editing web application built to provide creative image enhancement and intelligent editing experiences.
+
+**✨ Key Features**
+
+- 🎨 AI-powered photo enhancement.
+- 🖼️ Creative image editing.
+- 🤖 Intelligent AI-based editing capabilities.
+- ⚡ Modern and responsive user interface.
+- 🚀 Performance-focused application design.
+
+**🛠️ Technology Stack**
+
+`JavaScript` `Next.js` `Web Technologies`
+
+<div align="center">
+
+<a href="https://kitkat123.netlify.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-8B5CF6?style=for-the-badge&logo=netlify&logoColor=white" />
+</a>
+<a href="https://github.com/saharyarjaved/kitkat">
+<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## 🏆 Certifications
+
+| Certification | Issuing Organization | Date |
+|---|---|---|
+| Flutter – Cross-platform App Development | Simplilearn | Nov 2025 |
+| Certified PHP Engineer | Simplilearn | Jan 2025 |
+| Modern Database Systems | Saylor Academy | Nov 2025 |
+| JavaScript Core Concepts | Saylor Academy | Nov 2025 |
+| Python Programming | Saylor Academy | Nov 2025 |
+
+---
+
+## 🎓 Education
+
+| Qualification | Institution | Period |
+|---|---|---|
+| Bachelor's in Computer Science | RKDF University | 2024–2027 |
+| Diploma in CSE | RKDF University | 2022–2024 |
+| Intermediate (PCM) | Jehanabad College | 2019–2021 |
+| Matriculation | BSEB | 2018–2019 |
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=saharyarjaved&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saharyarjaved&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=saharyarjaved&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/saharyarjaved/saharyarjaved/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in collaborating on software development, AI research, and innovative technology projects.
+
+<div align="center">
+
+<a href="https://saharyarjaved-cs1f7i2fm-saharyar-javeds-projects.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Explore-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/saharyar-javed-8300162a4/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="mailto:rakibjaved1826@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Email_Me-EA4335?style=for-the-badge&logo=gmail" />
+</a>
+
+<a href="https://github.com/saharyarjaved">
+<img src="https://img.shields.io/badge/GitHub-saharyarjaved-181717?style=for-the-badge&logo=github" />
+</a>
+
+<br/><br/>
+
+### 💜 Thanks for visiting my GitHub profile!
+
+*"First, solve the problem. Then, write the code."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12002F,50:6C2BD9,100:A855F7&height=110&section=footer" width="100%" />
+
+</div>
